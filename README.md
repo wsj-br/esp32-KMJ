@@ -1,8 +1,25 @@
+<div align="center">
+
+<img src="images/mark.svg" alt="KMJ" width="152" height="94">
+
 # KMJ
 
-<img src="brand/mark.svg" alt="KMJ" width="152" height="94">
-
 KMJ turns a [LilyGO T-Display-S3 Pro](https://wiki.lilygo.cc/products/t-display-series/t-display-s3-pro/) or a [Waveshare ESP32-S3-Touch-LCD-1.85B](https://www.waveshare.com/esp32-s3-touch-lcd-1.85b.htm) into a network-controlled USB keyboard and mouse.
+
+<table>
+  <tr>
+    <td align="center" style="text-align: center;">
+      <img src="images/lilygo-t-display-s3-pro.png" alt="LilyGO T-Display-S3 Pro" width="92" height="160"><br>
+      <a href="https://wiki.lilygo.cc/products/t-display-series/t-display-s3-pro/">LilyGO T-Display-S3 Pro</a>
+    </td>
+    <td align="center" style="text-align: center;">
+      <img src="images/waveshare-esp32-s3-touch-lcd-1.85b.png" alt="Waveshare ESP32-S3-Touch-LCD-1.85B" width="178" height="160"><br>
+      <a href="https://www.waveshare.com/esp32-s3-touch-lcd-1.85b.htm">Waveshare ESP32-S3-Touch-LCD-1.85B</a>
+    </td>
+  </tr>
+</table>
+
+</div>
 
 Run the KMJ desktop app on the **source** computer and plug the board into the **target** computer. The app captures input on the source, sends it over the local network, and the board presents it to the target as a standard USB keyboard and mouse. KMJ carries input only; it does not provide video or remote access over the internet.
 

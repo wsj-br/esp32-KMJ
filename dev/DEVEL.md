@@ -107,7 +107,7 @@ Keep rustup's MSVC host triple (`x86_64-pc-windows-msvc` or `aarch64-pc-windows-
 
 | Path | What it is |
 | --- | --- |
-| [`brand/`](../brand/) | Logo, app icon, and favicon source SVGs. |
+| [`images/`](../images/) | Board photos and the source logo, app icon, and favicon. The desktop window loads its own copies from [`desktop/app/ui/`](../desktop/app/ui/). |
 | [`firmware/`](../firmware/) | PlatformIO firmware for the LilyGO T-Display-S3 Pro (`kmj`, `kmj-debug`) and the Waveshare ESP32-S3-Touch-LCD-1.85B (`kmj-ws185b`, `kmj-ws185b-debug`). The HID-only envs have no serial port; the `-debug` envs add USB serial. |
 | [`desktop/`](../desktop/) | Rust workspace containing the protocol, capture, client, and Tauri app crates. |
 | [`dev/proto/PROTOCOL.md`](proto/PROTOCOL.md) | Wire format. Locked vectors are in [`dev/proto/vectors/handshake.txt`](proto/vectors/handshake.txt). |

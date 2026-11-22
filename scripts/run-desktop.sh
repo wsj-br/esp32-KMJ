@@ -37,7 +37,7 @@ install_linux_launcher() {
   cp "$src/128x128.png" "$hicolor/128x128/apps/$id.png"
   cp "$src/128x128@2x.png" "$hicolor/256x256/apps/$id.png"
   cp "$src/icon.png" "$hicolor/512x512/apps/$id.png"
-  cp "$root/brand/app-icon.svg" "$hicolor/scalable/apps/$id.svg"
+  cp "$root/images/app-icon.svg" "$hicolor/scalable/apps/$id.svg"
   cat > "$apps/$id.desktop" <<EOF
 [Desktop Entry]
 Type=Application
