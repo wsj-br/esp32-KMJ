@@ -43,8 +43,6 @@ bool bus_ready(uint8_t instance) {
 void hid_begin(uint16_t vid, uint16_t pid) {
   g_usb.VID(vid);
   g_usb.PID(pid);
-  g_usb.productName("KMJ Composite");
-  g_usb.manufacturerName("KMJ");
   g_usb.usbAttributes(static_cast<uint8_t>(TUSB_DESC_CONFIG_ATT_SELF_POWERED | TUSB_DESC_CONFIG_ATT_REMOTE_WAKEUP));
   g_keyboard.begin();
   g_mouse.begin();
